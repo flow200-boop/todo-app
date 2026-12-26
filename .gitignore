@@ -1,0 +1,7 @@
+# Temporary build/editor artifacts
+*.tmp
+*.bak
+*.updated.exe
+.vs/
+bin/
+obj/
